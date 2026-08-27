@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>핑거 Level-Up — 버전 허브</title>
+<style>
+  :root { --green: hsl(185,62%,22%); --green-dark: hsl(152,42%,12%); --bg: hsl(40,15%,96%); }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Pretendard, -apple-system, "Malgun Gothic", sans-serif; background: var(--bg); color: #1a2b2e; padding: 48px 24px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; color: var(--green); margin-bottom: 8px; }
+  .sub { color: #5b6b6e; margin-bottom: 32px; font-size: 14px; }
+  .card { background: #fff; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,.06); padding: 20px 24px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .card .info b { font-size: 17px; }
+  .card .info .meta { color: #5b6b6e; font-size: 13px; margin-top: 4px; }
+  .badge { display: inline-block; background: var(--green); color: #fff; font-size: 11px; padding: 2px 10px; border-radius: 999px; margin-left: 8px; vertical-align: 2px; }
+  a.btn { background: var(--green); color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 10px; font-size: 14px; white-space: nowrap; }
+  a.btn:hover { background: var(--green-dark); }
+  a.btn.ghost { background: #eef2f2; color: var(--green); }
+  .note { font-size: 12px; color: #8a9698; margin-top: 28px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>핑거 Level-Up 프로토타입 — 버전 허브</h1>
+  <p class="sub">버전을 클릭하면 해당 시점의 프로토타입을 바로 시뮬레이션할 수 있습니다.</p>
+
+  <!-- ⬇ 새 버전 추가 시 이 목록 맨 위에 카드를 추가하세요 (최신이 위) -->
+  <div class="card">
+    <div class="info">
+      <b>v19</b><span class="badge">최신</span>
+      <div class="meta">2026-08-27 · Claude Cowork 제작 · 3역할 전 화면 + 어드민 4메뉴·운영 상태 바 · Supabase 배선 전</div>
+    </div>
+    <a class="btn" href="prototypes/핑거레벨업_프로토타입_v19.html">실행 ▶</a>
+  </div>
+
+  <div class="card">
+    <div class="info">
+      <b>최신본 바로가기</b>
+      <div class="meta">항상 가장 최근 버전과 동일한 파일 (핑거레벨업_프로토타입.html)</div>
+    </div>
+    <a class="btn ghost" href="핑거레벨업_프로토타입.html">실행 ▶</a>
+  </div>
+
+  <p class="note">
+    ⚠️ 본 프로토타입의 모든 인물·데이터는 화면 확인용 예시이며 실제 직원 정보가 아닙니다.<br />
+    기획 문서(PRD·ADR·로드맵)는 <code>docs/</code> 폴더에 있습니다.
+  </p>
+</div>
+</body>
+</html>
